@@ -30,5 +30,6 @@ public class User {
     }
 
     public void setIsActive(boolean b) {
+        this.inactive = !b;
     }
 }
