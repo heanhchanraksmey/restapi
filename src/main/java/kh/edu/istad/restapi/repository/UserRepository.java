@@ -14,18 +14,18 @@ public class UserRepository {
     private List<User> users;
     public UserRepository() {
         users = new ArrayList<>();
-        User userAdmin = new User(UUID.randomUUID(),
-                "Administrator", "admin",
-                "qwer", true);
-        User usrEditor = new User(UUID.randomUUID(),
-                "Editor", "editor",
-                "qwer", false);
-        User usrCustomer = new User(UUID.randomUUID(),
-                "Ki Lyna", "kilyna",
-                "qwer", true);
-        users.add(userAdmin);
-        users.add(usrEditor);
-        users.add(usrCustomer);
+//        User userAdmin = new User(UUID.randomUUID(),
+//                "Administrator", "admin",
+//                "qwer", true);
+//        User usrEditor = new User(UUID.randomUUID(),
+//                "Editor", "editor",
+//                "qwer", false);
+//        User usrCustomer = new User(UUID.randomUUID(),
+//                "Ki Lyna", "kilyna",
+//                "qwer", true);
+//        users.add(userAdmin);
+//        users.add(usrEditor);
+//        users.add(usrCustomer);
     }
     public List<User> selectAll() {
         return users;
@@ -48,5 +48,12 @@ public void insert(User user) {
 
       users.add(user);
       return user;
+    }
+
+    public void saveAll(List<User> user1) {
+    }
+
+    public int count() {
+        return users.size();
     }
 }
