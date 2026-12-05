@@ -8,18 +8,12 @@ import org.springframework.data.domain.Page;
 import java.util.List;
 import java.util.UUID;
 
-public interface
-UserService {
+public interface UserService {
 
     List<UserResponse> getAll();
-
-    // YOUR LOGIC
     Page<UserResponse> getAllUserWithPagination(int pageNumber, int pageSize);
-
     UserResponse getById(UUID id);
-
-
     UserResponse create(UserCreateRequest userCreateRequest);
-
     UserResponse updateById(UUID id, UserUpdateRequest userUpdateRequest);
+    Page<UserResponse> getAllWithPaging(int pageNumber, int pageSize);
 }

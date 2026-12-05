@@ -28,7 +28,7 @@ public class UserInitialization {
 
         // Create first user
         User user1 = new User();
-        user1.setName("Administrator"); // Fixed
+        user1.setName("Administrator");
         user1.setUsername("admin");
         user1.setPassword("admin123");
         user1.setEmail("admin@istad.edu.kh");
@@ -36,7 +36,7 @@ public class UserInitialization {
 
         // Create second user
         User user2 = new User();
-        user2.setName("Student"); // Fixed
+        user2.setName("Student");
         user2.setUsername("student");
         user2.setPassword("student123");
         user2.setEmail("student@istad.edu.kh");
@@ -44,7 +44,7 @@ public class UserInitialization {
 
 //        create third user
         User user3 = new User();
-        user3.setName("Teacher"); // Fixed
+        user3.setName("Teacher");
         user3.setUsername("teacher");
         user3.setPassword("teacher123");
         user3.setEmail("teacher@istad.edu.kh");

@@ -1,4 +1,4 @@
 package kh.edu.istad.restapi.dto;
 
-public class UserUpdateRequest {
+public record UserUpdateRequest(String name, boolean isActive) {
 }

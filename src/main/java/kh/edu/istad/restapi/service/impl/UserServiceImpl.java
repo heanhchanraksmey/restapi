@@ -12,7 +12,6 @@ import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
 import org.springframework.http.HttpStatus;
-import org.springframework.http.HttpStatusCode;
 import org.springframework.stereotype.Service;
 import org.springframework.web.server.ResponseStatusException;
 
@@ -70,8 +69,11 @@ public class UserServiceImpl implements UserService {
     public UserResponse updateById(UUID id, UserUpdateRequest userUpdateRequest) {
         User updateUser = userRepository.findById(id)
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND));
+        return null;
+    }
 
-
+    @Override
+    public Page<UserResponse> getAllWithPaging(int pageNumber, int pageSize) {
         return null;
     }
 }
