@@ -32,6 +32,4 @@ public List<UserResponse> getAll()
     return userService.getById(id);
 }
 
-
-
 }
