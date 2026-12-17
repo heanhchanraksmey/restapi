@@ -6,7 +6,7 @@ plugins {
 
 group = 'kh.edu.istad'
 version = '0.0.1-SNAPSHOT'
-description = 'restapi'
+description = 'stock-management'
 
 java {
     toolchain {
@@ -24,6 +24,8 @@ dependencies {
 
     //scala
     implementation 'org.springdoc:springdoc-openapi-starter-webmvc-scalar:3.2.1'
+    //validation
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
 
     compileOnly("org.mapstruct:mapstruct:1.6.3")
     annotationProcessor("org.mapstruct:mapstruct-processor:1.6.3")

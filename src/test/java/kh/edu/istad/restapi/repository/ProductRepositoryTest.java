@@ -1,7 +1,8 @@
 package kh.edu.istad.restapi.repository;
 
 
-import kh.edu.istad.restapi.model.Product;
+import kh.edu.istad.stockMS.model.Product;
+import kh.edu.istad.stockMS.repository.ProductRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
